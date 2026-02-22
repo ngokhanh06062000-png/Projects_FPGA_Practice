@@ -1,1 +1,7 @@
-This is project "64QAM on FPGA"
+This is project "64QAM digital signals to FPGA"
+Using model MATLAB coder and vivado 2022 for simulation.
+
+Day 1: 
+Structural diagram of a 64QAM modulation system:
+PRBS--->64QAM mapper--->oversampler--->FIR RRC
+
